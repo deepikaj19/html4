@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Chat | Workspace</title>
+    <link rel="stylesheet" href="4.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="chat-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Messages</h2>
+                <button class="new-chat-btn">+</button>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search conversations...">
+            </div>
+            <div class="conversation-list">
+                <div class="conv-item active">
+                    <div class="avatar">JD</div>
+                    <div class="conv-details">
+                        <div class="conv-top">
+                            <span class="name">Jane Doe</span>
+                            <span class="time">12:45 PM</span>
+                        </div>
+                        <p class="preview">The API integration is live! 🚀</p>
+                    </div>
+                </div>
+                <div class="conv-item">
+                    <div class="avatar" style="background: #10b981;">DS</div>
+                    <div class="conv-details">
+                        <div class="conv-top">
+                            <span class="name">Design System</span>
+                            <span class="time">Yesterday</span>
+                        </div>
+                        <p class="preview">New icons uploaded to Figma.</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="chat-window">
+            <header class="chat-header">
+                <div class="user-info">
+                    <div class="avatar">JD</div>
+                    <div>
+                        <h3>Jane Doe</h3>
+                        <span class="status">Online</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn">📞</button>
+                    <button class="icon-btn">⚙️</button>
+                </div>
+            </header>
+
+            <div class="message-area">
+                <div class="message received">
+                    <p>Hey! Have you seen the latest build for the Nexus dashboard?</p>
+                    <span class="msg-time">12:40 PM</span>
+                </div>
+                <div class="message sent">
+                    <p>Checking it out now. The glassmorphism looks incredible.</p>
+                    <span class="msg-time">12:42 PM</span>
+                </div>
+                <div class="message received">
+                    <p>The API integration is live! 🚀 Let's sync at 2 PM.</p>
+                    <span class="msg-time">12:45 PM</span>
+                </div>
+            </div>
+
+            <footer class="chat-input-area">
+                <div class="input-container">
+                    <button class="attach-btn">+</button>
+                    <input type="text" placeholder="Type a message...">
+                    <button class="send-btn">Send</button>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+</body>
+</html>
